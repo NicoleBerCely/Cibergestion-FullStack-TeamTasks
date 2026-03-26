@@ -1,0 +1,11 @@
+C:\Users\Nicol\Documents\Backend\NpsSystem.Domain\bin\Debug\net8.0\NpsSystem.Domain.deps.json
+C:\Users\Nicol\Documents\Backend\NpsSystem.Domain\bin\Debug\net8.0\NpsSystem.Domain.dll
+C:\Users\Nicol\Documents\Backend\NpsSystem.Domain\bin\Debug\net8.0\NpsSystem.Domain.pdb
+C:\Users\Nicol\Documents\Backend\NpsSystem.Domain\obj\Debug\net8.0\NpsSystem.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Nicol\Documents\Backend\NpsSystem.Domain\obj\Debug\net8.0\NpsSystem.Domain.AssemblyInfoInputs.cache
+C:\Users\Nicol\Documents\Backend\NpsSystem.Domain\obj\Debug\net8.0\NpsSystem.Domain.AssemblyInfo.cs
+C:\Users\Nicol\Documents\Backend\NpsSystem.Domain\obj\Debug\net8.0\NpsSystem.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Nicol\Documents\Backend\NpsSystem.Domain\obj\Debug\net8.0\NpsSystem.Domain.dll
+C:\Users\Nicol\Documents\Backend\NpsSystem.Domain\obj\Debug\net8.0\refint\NpsSystem.Domain.dll
+C:\Users\Nicol\Documents\Backend\NpsSystem.Domain\obj\Debug\net8.0\NpsSystem.Domain.pdb
+C:\Users\Nicol\Documents\Backend\NpsSystem.Domain\obj\Debug\net8.0\ref\NpsSystem.Domain.dll

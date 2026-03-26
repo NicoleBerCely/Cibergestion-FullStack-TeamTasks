@@ -1,0 +1,17 @@
+C:\Users\Nicol\Documents\Backend\NpsSystem.Infrastructure\bin\Debug\net8.0\NpsSystem.Infrastructure.deps.json
+C:\Users\Nicol\Documents\Backend\NpsSystem.Infrastructure\bin\Debug\net8.0\NpsSystem.Infrastructure.dll
+C:\Users\Nicol\Documents\Backend\NpsSystem.Infrastructure\bin\Debug\net8.0\NpsSystem.Infrastructure.pdb
+C:\Users\Nicol\Documents\Backend\NpsSystem.Infrastructure\bin\Debug\net8.0\NpsSystem.Application.dll
+C:\Users\Nicol\Documents\Backend\NpsSystem.Infrastructure\bin\Debug\net8.0\NpsSystem.Domain.dll
+C:\Users\Nicol\Documents\Backend\NpsSystem.Infrastructure\bin\Debug\net8.0\NpsSystem.Application.pdb
+C:\Users\Nicol\Documents\Backend\NpsSystem.Infrastructure\bin\Debug\net8.0\NpsSystem.Domain.pdb
+C:\Users\Nicol\Documents\Backend\NpsSystem.Infrastructure\obj\Debug\net8.0\NpsSystem.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\Nicol\Documents\Backend\NpsSystem.Infrastructure\obj\Debug\net8.0\NpsSystem.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Nicol\Documents\Backend\NpsSystem.Infrastructure\obj\Debug\net8.0\NpsSystem.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\Nicol\Documents\Backend\NpsSystem.Infrastructure\obj\Debug\net8.0\NpsSystem.Infrastructure.AssemblyInfo.cs
+C:\Users\Nicol\Documents\Backend\NpsSystem.Infrastructure\obj\Debug\net8.0\NpsSystem.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\Nicol\Documents\Backend\NpsSystem.Infrastructure\obj\Debug\net8.0\NpsSyste.5CF75F5D.Up2Date
+C:\Users\Nicol\Documents\Backend\NpsSystem.Infrastructure\obj\Debug\net8.0\NpsSystem.Infrastructure.dll
+C:\Users\Nicol\Documents\Backend\NpsSystem.Infrastructure\obj\Debug\net8.0\refint\NpsSystem.Infrastructure.dll
+C:\Users\Nicol\Documents\Backend\NpsSystem.Infrastructure\obj\Debug\net8.0\NpsSystem.Infrastructure.pdb
+C:\Users\Nicol\Documents\Backend\NpsSystem.Infrastructure\obj\Debug\net8.0\ref\NpsSystem.Infrastructure.dll

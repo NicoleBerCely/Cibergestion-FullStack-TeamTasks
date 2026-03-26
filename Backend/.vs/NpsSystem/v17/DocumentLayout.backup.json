@@ -1,0 +1,458 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Nicol\\Documents\\Backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{18D17103-BF93-4F6E-9CF4-474B94D7F19F}|NpsSystem.Api\\NpsSystem.Api.csproj|c:\\users\\nicol\\documents\\backend\\npssystem.api\\controllers\\votecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18D17103-BF93-4F6E-9CF4-474B94D7F19F}|NpsSystem.Api\\NpsSystem.Api.csproj|solutionrelative:npssystem.api\\controllers\\votecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87A60834-BA9B-486C-8EB4-3B1C393C91E9}|NpsSystem.Domain\\NpsSystem.Domain.csproj|c:\\users\\nicol\\documents\\backend\\npssystem.domain\\entities\\vote.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87A60834-BA9B-486C-8EB4-3B1C393C91E9}|NpsSystem.Domain\\NpsSystem.Domain.csproj|solutionrelative:npssystem.domain\\entities\\vote.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87A60834-BA9B-486C-8EB4-3B1C393C91E9}|NpsSystem.Domain\\NpsSystem.Domain.csproj|c:\\users\\nicol\\documents\\backend\\npssystem.domain\\interfaces\\ivoterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87A60834-BA9B-486C-8EB4-3B1C393C91E9}|NpsSystem.Domain\\NpsSystem.Domain.csproj|solutionrelative:npssystem.domain\\interfaces\\ivoterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{592D2EF7-6725-42C5-870C-92B4986B674F}|NpsSystem.Infrastructure\\NpsSystem.Infrastructure.csproj|c:\\users\\nicol\\documents\\backend\\npssystem.infrastructure\\repositories\\voterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{592D2EF7-6725-42C5-870C-92B4986B674F}|NpsSystem.Infrastructure\\NpsSystem.Infrastructure.csproj|solutionrelative:npssystem.infrastructure\\repositories\\voterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB56F687-3807-4148-908F-48BFE313DDAE}|NpsSystem.Application\\NpsSystem.Application.csproj|c:\\users\\nicol\\documents\\backend\\npssystem.application\\dtos\\voterequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB56F687-3807-4148-908F-48BFE313DDAE}|NpsSystem.Application\\NpsSystem.Application.csproj|solutionrelative:npssystem.application\\dtos\\voterequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18D17103-BF93-4F6E-9CF4-474B94D7F19F}|NpsSystem.Api\\NpsSystem.Api.csproj|c:\\users\\nicol\\documents\\backend\\npssystem.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18D17103-BF93-4F6E-9CF4-474B94D7F19F}|NpsSystem.Api\\NpsSystem.Api.csproj|solutionrelative:npssystem.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB56F687-3807-4148-908F-48BFE313DDAE}|NpsSystem.Application\\NpsSystem.Application.csproj|c:\\users\\nicol\\documents\\backend\\npssystem.application\\features\\loginhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB56F687-3807-4148-908F-48BFE313DDAE}|NpsSystem.Application\\NpsSystem.Application.csproj|solutionrelative:npssystem.application\\features\\loginhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{592D2EF7-6725-42C5-870C-92B4986B674F}|NpsSystem.Infrastructure\\NpsSystem.Infrastructure.csproj|c:\\users\\nicol\\documents\\backend\\npssystem.infrastructure\\security\\jwtprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{592D2EF7-6725-42C5-870C-92B4986B674F}|NpsSystem.Infrastructure\\NpsSystem.Infrastructure.csproj|solutionrelative:npssystem.infrastructure\\security\\jwtprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{592D2EF7-6725-42C5-870C-92B4986B674F}|NpsSystem.Infrastructure\\NpsSystem.Infrastructure.csproj|c:\\users\\nicol\\documents\\backend\\npssystem.infrastructure\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{592D2EF7-6725-42C5-870C-92B4986B674F}|NpsSystem.Infrastructure\\NpsSystem.Infrastructure.csproj|solutionrelative:npssystem.infrastructure\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18D17103-BF93-4F6E-9CF4-474B94D7F19F}|NpsSystem.Api\\NpsSystem.Api.csproj|c:\\users\\nicol\\documents\\backend\\npssystem.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{18D17103-BF93-4F6E-9CF4-474B94D7F19F}|NpsSystem.Api\\NpsSystem.Api.csproj|solutionrelative:npssystem.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18D17103-BF93-4F6E-9CF4-474B94D7F19F}|NpsSystem.Api\\NpsSystem.Api.csproj|c:\\users\\nicol\\documents\\backend\\npssystem.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18D17103-BF93-4F6E-9CF4-474B94D7F19F}|NpsSystem.Api\\NpsSystem.Api.csproj|solutionrelative:npssystem.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18D17103-BF93-4F6E-9CF4-474B94D7F19F}|NpsSystem.Api\\NpsSystem.Api.csproj|c:\\users\\nicol\\documents\\backend\\npssystem.api\\npssystem.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{18D17103-BF93-4F6E-9CF4-474B94D7F19F}|NpsSystem.Api\\NpsSystem.Api.csproj|solutionrelative:npssystem.api\\npssystem.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB56F687-3807-4148-908F-48BFE313DDAE}|NpsSystem.Application\\NpsSystem.Application.csproj|c:\\users\\nicol\\documents\\backend\\npssystem.application\\features\\npsqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB56F687-3807-4148-908F-48BFE313DDAE}|NpsSystem.Application\\NpsSystem.Application.csproj|solutionrelative:npssystem.application\\features\\npsqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87A60834-BA9B-486C-8EB4-3B1C393C91E9}|NpsSystem.Domain\\NpsSystem.Domain.csproj|c:\\users\\nicol\\documents\\backend\\npssystem.domain\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87A60834-BA9B-486C-8EB4-3B1C393C91E9}|NpsSystem.Domain\\NpsSystem.Domain.csproj|solutionrelative:npssystem.domain\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87A60834-BA9B-486C-8EB4-3B1C393C91E9}|NpsSystem.Domain\\NpsSystem.Domain.csproj|c:\\users\\nicol\\documents\\backend\\npssystem.domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87A60834-BA9B-486C-8EB4-3B1C393C91E9}|NpsSystem.Domain\\NpsSystem.Domain.csproj|solutionrelative:npssystem.domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB56F687-3807-4148-908F-48BFE313DDAE}|NpsSystem.Application\\NpsSystem.Application.csproj|c:\\users\\nicol\\documents\\backend\\npssystem.application\\dtos\\loginresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB56F687-3807-4148-908F-48BFE313DDAE}|NpsSystem.Application\\NpsSystem.Application.csproj|solutionrelative:npssystem.application\\dtos\\loginresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB56F687-3807-4148-908F-48BFE313DDAE}|NpsSystem.Application\\NpsSystem.Application.csproj|c:\\users\\nicol\\documents\\backend\\npssystem.application\\dtos\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB56F687-3807-4148-908F-48BFE313DDAE}|NpsSystem.Application\\NpsSystem.Application.csproj|solutionrelative:npssystem.application\\dtos\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{592D2EF7-6725-42C5-870C-92B4986B674F}|NpsSystem.Infrastructure\\NpsSystem.Infrastructure.csproj|c:\\users\\nicol\\documents\\backend\\npssystem.infrastructure\\npssystem.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{592D2EF7-6725-42C5-870C-92B4986B674F}|NpsSystem.Infrastructure\\NpsSystem.Infrastructure.csproj|solutionrelative:npssystem.infrastructure\\npssystem.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87A60834-BA9B-486C-8EB4-3B1C393C91E9}|NpsSystem.Domain\\NpsSystem.Domain.csproj|c:\\users\\nicol\\documents\\backend\\npssystem.domain\\npssystem.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{87A60834-BA9B-486C-8EB4-3B1C393C91E9}|NpsSystem.Domain\\NpsSystem.Domain.csproj|solutionrelative:npssystem.domain\\npssystem.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB56F687-3807-4148-908F-48BFE313DDAE}|NpsSystem.Application\\NpsSystem.Application.csproj|c:\\users\\nicol\\documents\\backend\\npssystem.application\\npssystem.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{EB56F687-3807-4148-908F-48BFE313DDAE}|NpsSystem.Application\\NpsSystem.Application.csproj|solutionrelative:npssystem.application\\npssystem.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18D17103-BF93-4F6E-9CF4-474B94D7F19F}|NpsSystem.Api\\NpsSystem.Api.csproj|c:\\users\\nicol\\documents\\backend\\npssystem.api\\security\\tokenvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18D17103-BF93-4F6E-9CF4-474B94D7F19F}|NpsSystem.Api\\NpsSystem.Api.csproj|solutionrelative:npssystem.api\\security\\tokenvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87A60834-BA9B-486C-8EB4-3B1C393C91E9}|NpsSystem.Domain\\NpsSystem.Domain.csproj|c:\\users\\nicol\\documents\\backend\\npssystem.domain\\interfaces\\ijwtprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87A60834-BA9B-486C-8EB4-3B1C393C91E9}|NpsSystem.Domain\\NpsSystem.Domain.csproj|solutionrelative:npssystem.domain\\interfaces\\ijwtprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{592D2EF7-6725-42C5-870C-92B4986B674F}|NpsSystem.Infrastructure\\NpsSystem.Infrastructure.csproj|c:\\users\\nicol\\documents\\backend\\npssystem.infrastructure\\npssystem.infrastructure.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{592D2EF7-6725-42C5-870C-92B4986B674F}|NpsSystem.Infrastructure\\NpsSystem.Infrastructure.csproj|solutionrelative:npssystem.infrastructure\\npssystem.infrastructure.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87A60834-BA9B-486C-8EB4-3B1C393C91E9}|NpsSystem.Domain\\NpsSystem.Domain.csproj|c:\\users\\nicol\\documents\\backend\\npssystem.domain\\npssystem.domain.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{87A60834-BA9B-486C-8EB4-3B1C393C91E9}|NpsSystem.Domain\\NpsSystem.Domain.csproj|solutionrelative:npssystem.domain\\npssystem.domain.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB56F687-3807-4148-908F-48BFE313DDAE}|NpsSystem.Application\\NpsSystem.Application.csproj|c:\\users\\nicol\\documents\\backend\\npssystem.application\\npssystem.application.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{EB56F687-3807-4148-908F-48BFE313DDAE}|NpsSystem.Application\\NpsSystem.Application.csproj|solutionrelative:npssystem.application\\npssystem.application.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18D17103-BF93-4F6E-9CF4-474B94D7F19F}|NpsSystem.Api\\NpsSystem.Api.csproj|c:\\users\\nicol\\documents\\backend\\npssystem.api\\npssystem.api.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{18D17103-BF93-4F6E-9CF4-474B94D7F19F}|NpsSystem.Api\\NpsSystem.Api.csproj|solutionrelative:npssystem.api\\npssystem.api.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IVoteRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Nicol\\Documents\\Backend\\NpsSystem.Domain\\Interfaces\\IVoteRepository.cs",
+              "RelativeDocumentMoniker": "NpsSystem.Domain\\Interfaces\\IVoteRepository.cs",
+              "ToolTip": "C:\\Users\\Nicol\\Documents\\Backend\\NpsSystem.Domain\\Interfaces\\IVoteRepository.cs",
+              "RelativeToolTip": "NpsSystem.Domain\\Interfaces\\IVoteRepository.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAiwA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T19:08:52.215Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LoginHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Nicol\\Documents\\Backend\\NpsSystem.Application\\Features\\LoginHandler.cs",
+              "RelativeDocumentMoniker": "NpsSystem.Application\\Features\\LoginHandler.cs",
+              "ToolTip": "C:\\Users\\Nicol\\Documents\\Backend\\NpsSystem.Application\\Features\\LoginHandler.cs",
+              "RelativeToolTip": "NpsSystem.Application\\Features\\LoginHandler.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAqwBUAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T18:10:54.415Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "VoteRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Nicol\\Documents\\Backend\\NpsSystem.Infrastructure\\Repositories\\VoteRepository.cs",
+              "RelativeDocumentMoniker": "NpsSystem.Infrastructure\\Repositories\\VoteRepository.cs",
+              "ToolTip": "C:\\Users\\Nicol\\Documents\\Backend\\NpsSystem.Infrastructure\\Repositories\\VoteRepository.cs",
+              "RelativeToolTip": "NpsSystem.Infrastructure\\Repositories\\VoteRepository.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAswCIAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T18:02:43.267Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Vote.cs",
+              "DocumentMoniker": "C:\\Users\\Nicol\\Documents\\Backend\\NpsSystem.Domain\\Entities\\Vote.cs",
+              "RelativeDocumentMoniker": "NpsSystem.Domain\\Entities\\Vote.cs",
+              "ToolTip": "C:\\Users\\Nicol\\Documents\\Backend\\NpsSystem.Domain\\Entities\\Vote.cs",
+              "RelativeToolTip": "NpsSystem.Domain\\Entities\\Vote.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T16:05:18.955Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "VoteRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Nicol\\Documents\\Backend\\NpsSystem.Application\\DTOs\\VoteRequest.cs",
+              "RelativeDocumentMoniker": "NpsSystem.Application\\DTOs\\VoteRequest.cs",
+              "ToolTip": "C:\\Users\\Nicol\\Documents\\Backend\\NpsSystem.Application\\DTOs\\VoteRequest.cs",
+              "RelativeToolTip": "NpsSystem.Application\\DTOs\\VoteRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T18:34:54.37Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "VoteController.cs",
+              "DocumentMoniker": "C:\\Users\\Nicol\\Documents\\Backend\\NpsSystem.Api\\Controllers\\VoteController.cs",
+              "RelativeDocumentMoniker": "NpsSystem.Api\\Controllers\\VoteController.cs",
+              "ToolTip": "C:\\Users\\Nicol\\Documents\\Backend\\NpsSystem.Api\\Controllers\\VoteController.cs*",
+              "RelativeToolTip": "NpsSystem.Api\\Controllers\\VoteController.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T16:18:17.571Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\Nicol\\Documents\\Backend\\NpsSystem.Api\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "NpsSystem.Api\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\Nicol\\Documents\\Backend\\NpsSystem.Api\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "NpsSystem.Api\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAWwA8AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T18:16:33.611Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "JwtProvider.cs",
+              "DocumentMoniker": "C:\\Users\\Nicol\\Documents\\Backend\\NpsSystem.Infrastructure\\Security\\JwtProvider.cs",
+              "RelativeDocumentMoniker": "NpsSystem.Infrastructure\\Security\\JwtProvider.cs",
+              "ToolTip": "C:\\Users\\Nicol\\Documents\\Backend\\NpsSystem.Infrastructure\\Security\\JwtProvider.cs",
+              "RelativeToolTip": "NpsSystem.Infrastructure\\Security\\JwtProvider.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAqwBMAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T18:33:32.566Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Nicol\\Documents\\Backend\\NpsSystem.Infrastructure\\Repositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "NpsSystem.Infrastructure\\Repositories\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\Nicol\\Documents\\Backend\\NpsSystem.Infrastructure\\Repositories\\UserRepository.cs",
+              "RelativeToolTip": "NpsSystem.Infrastructure\\Repositories\\UserRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T18:24:41.077Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Nicol\\Documents\\Backend\\NpsSystem.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "NpsSystem.Api\\appsettings.json",
+              "ToolTip": "C:\\Users\\Nicol\\Documents\\Backend\\NpsSystem.Api\\appsettings.json",
+              "RelativeToolTip": "NpsSystem.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-26T15:56:34.799Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Nicol\\Documents\\Backend\\NpsSystem.Api\\Program.cs",
+              "RelativeDocumentMoniker": "NpsSystem.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\Nicol\\Documents\\Backend\\NpsSystem.Api\\Program.cs",
+              "RelativeToolTip": "NpsSystem.Api\\Program.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T16:13:53.191Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "NpsSystem.Api.csproj",
+              "DocumentMoniker": "C:\\Users\\Nicol\\Documents\\Backend\\NpsSystem.Api\\NpsSystem.Api.csproj",
+              "RelativeDocumentMoniker": "NpsSystem.Api\\NpsSystem.Api.csproj",
+              "ToolTip": "C:\\Users\\Nicol\\Documents\\Backend\\NpsSystem.Api\\NpsSystem.Api.csproj",
+              "RelativeToolTip": "NpsSystem.Api\\NpsSystem.Api.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-26T16:17:56.245Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "NpsQueryHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Nicol\\Documents\\Backend\\NpsSystem.Application\\Features\\NpsQueryHandler.cs",
+              "RelativeDocumentMoniker": "NpsSystem.Application\\Features\\NpsQueryHandler.cs",
+              "ToolTip": "C:\\Users\\Nicol\\Documents\\Backend\\NpsSystem.Application\\Features\\NpsQueryHandler.cs",
+              "RelativeToolTip": "NpsSystem.Application\\Features\\NpsQueryHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T18:30:47.626Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Nicol\\Documents\\Backend\\NpsSystem.Domain\\Interfaces\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "NpsSystem.Domain\\Interfaces\\IUserRepository.cs",
+              "ToolTip": "C:\\Users\\Nicol\\Documents\\Backend\\NpsSystem.Domain\\Interfaces\\IUserRepository.cs",
+              "RelativeToolTip": "NpsSystem.Domain\\Interfaces\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAkAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T18:32:32.099Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "LoginResponse.cs",
+              "DocumentMoniker": "C:\\Users\\Nicol\\Documents\\Backend\\NpsSystem.Application\\DTOs\\LoginResponse.cs",
+              "RelativeDocumentMoniker": "NpsSystem.Application\\DTOs\\LoginResponse.cs",
+              "ToolTip": "C:\\Users\\Nicol\\Documents\\Backend\\NpsSystem.Application\\DTOs\\LoginResponse.cs",
+              "RelativeToolTip": "NpsSystem.Application\\DTOs\\LoginResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T18:34:38.938Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Nicol\\Documents\\Backend\\NpsSystem.Application\\DTOs\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "NpsSystem.Application\\DTOs\\LoginRequest.cs",
+              "ToolTip": "C:\\Users\\Nicol\\Documents\\Backend\\NpsSystem.Application\\DTOs\\LoginRequest.cs",
+              "RelativeToolTip": "NpsSystem.Application\\DTOs\\LoginRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T18:34:30.104Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Nicol\\Documents\\Backend\\NpsSystem.Domain\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "NpsSystem.Domain\\Entities\\User.cs",
+              "ToolTip": "C:\\Users\\Nicol\\Documents\\Backend\\NpsSystem.Domain\\Entities\\User.cs",
+              "RelativeToolTip": "NpsSystem.Domain\\Entities\\User.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAwBIAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T16:04:59.012Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "TokenValidator.cs",
+              "DocumentMoniker": "C:\\Users\\Nicol\\Documents\\Backend\\NpsSystem.Api\\Security\\TokenValidator.cs",
+              "RelativeDocumentMoniker": "NpsSystem.Api\\Security\\TokenValidator.cs",
+              "ToolTip": "C:\\Users\\Nicol\\Documents\\Backend\\NpsSystem.Api\\Security\\TokenValidator.cs",
+              "RelativeToolTip": "NpsSystem.Api\\Security\\TokenValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T18:29:34.263Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "NpsSystem.Domain",
+              "DocumentMoniker": "C:\\Users\\Nicol\\Documents\\Backend\\NpsSystem.Domain\\NpsSystem.Domain.csproj",
+              "RelativeDocumentMoniker": "NpsSystem.Domain\\NpsSystem.Domain.csproj",
+              "ToolTip": "C:\\Users\\Nicol\\Documents\\Backend\\NpsSystem.Domain\\NpsSystem.Domain.csproj",
+              "RelativeToolTip": "NpsSystem.Domain\\NpsSystem.Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-26T17:54:28.328Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "NpsSystem.Infrastructure.csproj",
+              "DocumentMoniker": "C:\\Users\\Nicol\\Documents\\Backend\\NpsSystem.Infrastructure\\NpsSystem.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "NpsSystem.Infrastructure\\NpsSystem.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\Nicol\\Documents\\Backend\\NpsSystem.Infrastructure\\NpsSystem.Infrastructure.csproj",
+              "RelativeToolTip": "NpsSystem.Infrastructure\\NpsSystem.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-26T16:06:20.819Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "NpsSystem.Application",
+              "DocumentMoniker": "C:\\Users\\Nicol\\Documents\\Backend\\NpsSystem.Application\\NpsSystem.Application.csproj",
+              "RelativeDocumentMoniker": "NpsSystem.Application\\NpsSystem.Application.csproj",
+              "ToolTip": "C:\\Users\\Nicol\\Documents\\Backend\\NpsSystem.Application\\NpsSystem.Application.csproj",
+              "RelativeToolTip": "NpsSystem.Application\\NpsSystem.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-26T17:54:17.659Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IJwtProvider.cs",
+              "DocumentMoniker": "C:\\Users\\Nicol\\Documents\\Backend\\NpsSystem.Domain\\Interfaces\\IJwtProvider.cs",
+              "RelativeDocumentMoniker": "NpsSystem.Domain\\Interfaces\\IJwtProvider.cs",
+              "ToolTip": "C:\\Users\\Nicol\\Documents\\Backend\\NpsSystem.Domain\\Interfaces\\IJwtProvider.cs",
+              "RelativeToolTip": "NpsSystem.Domain\\Interfaces\\IJwtProvider.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T18:12:44.191Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "NpsSystem.Infrastructure",
+              "DocumentMoniker": "C:\\Users\\Nicol\\Documents\\Backend\\NpsSystem.Infrastructure\\NpsSystem.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "NpsSystem.Infrastructure\\NpsSystem.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\Nicol\\Documents\\Backend\\NpsSystem.Infrastructure\\NpsSystem.Infrastructure.csproj",
+              "RelativeToolTip": "NpsSystem.Infrastructure\\NpsSystem.Infrastructure.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-26T17:05:16.315Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "NpsSystem.Domain",
+              "DocumentMoniker": "C:\\Users\\Nicol\\Documents\\Backend\\NpsSystem.Domain\\NpsSystem.Domain.csproj",
+              "RelativeDocumentMoniker": "NpsSystem.Domain\\NpsSystem.Domain.csproj",
+              "ToolTip": "C:\\Users\\Nicol\\Documents\\Backend\\NpsSystem.Domain\\NpsSystem.Domain.csproj",
+              "RelativeToolTip": "NpsSystem.Domain\\NpsSystem.Domain.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-26T17:54:36.725Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "NpsSystem.Application",
+              "DocumentMoniker": "C:\\Users\\Nicol\\Documents\\Backend\\NpsSystem.Application\\NpsSystem.Application.csproj",
+              "RelativeDocumentMoniker": "NpsSystem.Application\\NpsSystem.Application.csproj",
+              "ToolTip": "C:\\Users\\Nicol\\Documents\\Backend\\NpsSystem.Application\\NpsSystem.Application.csproj",
+              "RelativeToolTip": "NpsSystem.Application\\NpsSystem.Application.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-26T17:54:20.779Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "NpsSystem.Api",
+              "DocumentMoniker": "C:\\Users\\Nicol\\Documents\\Backend\\NpsSystem.Api\\NpsSystem.Api.csproj",
+              "RelativeDocumentMoniker": "NpsSystem.Api\\NpsSystem.Api.csproj",
+              "ToolTip": "C:\\Users\\Nicol\\Documents\\Backend\\NpsSystem.Api\\NpsSystem.Api.csproj",
+              "RelativeToolTip": "NpsSystem.Api\\NpsSystem.Api.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-26T17:05:28.829Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
